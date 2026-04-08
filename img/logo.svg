@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 320" fill="none">
+  <!-- Burger bun top -->
+  <path d="M150 40 C80 40, 30 85, 30 130 C30 135, 32 140, 35 145 L265 145 C268 140, 270 135, 270 130 C270 85, 220 40, 150 40Z" fill="#f5f0eb"/>
+  <!-- Sesame seeds -->
+  <ellipse cx="120" cy="85" rx="5" ry="7" fill="#0f0f0f" opacity="0.3"/>
+  <ellipse cx="150" cy="75" rx="5" ry="7" fill="#0f0f0f" opacity="0.3"/>
+  <ellipse cx="180" cy="85" rx="5" ry="7" fill="#0f0f0f" opacity="0.3"/>
+  <ellipse cx="135" cy="105" rx="5" ry="7" fill="#0f0f0f" opacity="0.3"/>
+  <ellipse cx="165" cy="100" rx="5" ry="7" fill="#0f0f0f" opacity="0.3"/>
+  <ellipse cx="195" cy="105" rx="5" ry="7" fill="#0f0f0f" opacity="0.3"/>
+  <ellipse cx="105" cy="105" rx="5" ry="7" fill="#0f0f0f" opacity="0.3"/>
+  <!-- Cheese / sauce wavy line -->
+  <path d="M25 155 C50 165, 70 148, 95 158 C120 168, 140 148, 165 158 C190 168, 210 148, 235 158 C260 168, 275 155, 275 155" stroke="#f5f0eb" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- Patty -->
+  <rect x="30" y="165" width="240" height="35" rx="8" fill="#f5f0eb"/>
+  <!-- Bun bottom -->
+  <path d="M35 210 L265 210 C265 210, 270 230, 260 240 C250 250, 50 250, 40 240 C30 230, 35 210, 35 210Z" fill="#f5f0eb"/>
+  <!-- Text: GRILL • PUB -->
+  <text x="150" y="285" text-anchor="middle" font-family="'Georgia', serif" font-size="38" font-weight="400" letter-spacing="6" fill="#f5f0eb">GRILL<tspan font-size="14" dy="-4" dx="6">●</tspan><tspan font-size="38" dy="4" dx="6">PUB</tspan></text>
+  <!-- Underline -->
+  <line x1="45" y1="295" x2="255" y2="295" stroke="#f5f0eb" stroke-width="1.5"/>
+  <!-- Subtitle -->
+  <text x="150" y="315" text-anchor="middle" font-family="'Georgia', serif" font-size="14" letter-spacing="5" fill="#f5f0eb">JEDZENIE Z KLIMATEM</text>
+</svg>

@@ -76,6 +76,21 @@ body {
 
 .nav-logo .flame { color: var(--accent-orange); font-size: 1.4rem; }
 
+.nav-logo-img {
+  height: 36px;
+  width: auto;
+  transition: transform 0.3s;
+}
+.nav-logo:hover .nav-logo-img { transform: scale(1.05); }
+
+.hero-logo {
+  width: clamp(140px, 20vw, 200px);
+  height: auto;
+  margin-bottom: 1.5rem;
+  animation: fadeInDown 0.8s ease;
+  filter: drop-shadow(0 4px 20px rgba(232,115,42,0.2));
+}
+
 .nav-links { display: flex; gap: 2rem; list-style: none; }
 
 .nav-links a {
