@@ -77,7 +77,7 @@ body {
 .nav-logo .flame { color: var(--accent-orange); font-size: 1.4rem; }
 
 .nav-logo-img {
-  height: 36px;
+  height: 24px;
   width: auto;
   transition: transform 0.3s;
 }
